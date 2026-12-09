@@ -44,6 +44,7 @@ The first request returns up to 100 records and you can check the next page for 
 [
   {
     "id":16,
+    "external_id":"73142",
     "name":"Build Death Star",
     "budget":150.0,
     "date_closed":null,
@@ -58,6 +59,7 @@ The first request returns up to 100 records and you can check the next page for 
   },
   {
     "id":4,
+    "external_id":null,
     "name":"Clean Up Alderaan",
     "budget":50.0,
     "date_closed":null,
@@ -73,6 +75,8 @@ The first request returns up to 100 records and you can check the next page for 
 ]
 ```
 
+`external_id` is the ID of the linked Basecamp project, Asana project or Trello board. It is a string, even for numeric Basecamp IDs, or `null` if the project is unlinked. The response omits the integration name. The field is read-only on create and update, and project lists do not support filtering by it.
+
 Get project
 -----------
 
@@ -82,6 +86,7 @@ Get project
 ```json
 {
   "id":16,
+  "external_id":"73142",
   "name":"Build Death Star",
   "budget":150.0,
   "date_closed":null,
