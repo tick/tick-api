@@ -23,6 +23,7 @@ The standard response follows.
 [
   {
     "id":"25",
+    "external_id":"86103",
     "name":"Install exhaust port",
     "budget":14.0,
     "position":1,
@@ -35,6 +36,7 @@ The standard response follows.
   },
   {
     "id":"26",
+    "external_id":null,
     "name":"Shield exhaust port",
     "budget":1.0,
     "position":2,
@@ -47,6 +49,8 @@ The standard response follows.
   }
 ]
 ```
+
+`external_id` is the ID of the linked record. Depending on the account's sync setting, it identifies a Basecamp to-do list or to-do, an Asana task or subtask, or a Trello list or card. It is a string, even for numeric Basecamp IDs, or `null` if the task is unlinked. The response omits the integration name. The field is read-only on create and update, and task lists do not support filtering by it.
 
 Get recent tasks
 ----------------
@@ -65,6 +69,7 @@ Get closed tasks
 [
   {
     "id":"25",
+    "external_id":"86103",
     "name":"Install exhaust port",
     "budget":14.0,
     "position":1,
@@ -77,6 +82,7 @@ Get closed tasks
   },
   {
     "id":"26",
+    "external_id":null,
     "name":"Shield exhaust port",
     "budget":1.0,
     "position":2,
@@ -99,6 +105,7 @@ Get task
 ```json
 {
   "id":"25",
+  "external_id":"86103",
   "name":"Install exhaust port",
   "budget":14.0,
   "position":1,
@@ -117,6 +124,7 @@ Get task
   "project":
     {
       "id":16,
+      "external_id":"73142",
       "name":"Build Death Star",
       "budget":150.0,
       "date_closed":null,

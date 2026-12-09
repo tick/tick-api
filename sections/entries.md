@@ -98,6 +98,7 @@ Get entry
   "task":
     {
     "id":"24",
+    "external_id":"86102",
     "name":"Install exhaust port",
     "budget":14.0,
     "position":1,
