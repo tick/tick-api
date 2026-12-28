@@ -11,13 +11,17 @@ Use HTTPS. Subscription URLs start with `https://www.tickspot.com/{subscription_
 Authentication
 --------------
 
-To get your subscription ID and token, send your email and password with HTTP Basic authentication to `GET https://www.tickspot.com/api/v2/roles.json`. For subscription requests, the method "Token" and the token key should be included in the Authorization HTTP header. The key should be prefixed by the string literal "token=" with no whitespace. For example:
+Each request needs a subscription ID and an API token. To find yours, log in to Tick, click **Account**, then **Edit Profile**, and look under **API Information**. If you belong to more than one subscription, switch to each one to get its ID and token.
+
+If other people will use your app, have each person paste in their own subscription ID and token. Never ask for their Tick password.
+
+Send the token in the `Authorization` header, in this format:
 
 ```shell
 Authorization: Token token=ApV99yzvwApV99yzvwApV99yzvwApV99yzvw
 ```
 
-See the [roles reference](sections/roles.md) for a request example.
+See [Roles](sections/roles.md) for how tokens work across subscriptions.
 
 User Agent
 ----------
